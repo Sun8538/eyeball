@@ -1,0 +1,23 @@
+# Smart Eye Control - Python Dependencies
+# For Windows systems
+
+# Core computer vision and image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+imutils>=0.5.4
+
+# Face detection and landmark prediction
+dlib-bin>=19.24.0
+
+# Mouse and keyboard control
+pyautogui>=0.9.50
+pynput>=1.7.6
+
+# Speech recognition for voice commands
+SpeechRecognition>=3.10.0
+
+# PyAudio for microphone input (OPTIONAL - see INSTALLATION.md)
+# Note: PyAudio requires Microsoft Visual C++ 14.0 or greater
+# If installation fails, the app will work without voice control
+# Uncomment the line below only after following PyAudio installation guide
+ pyaudio>=0.2.11
